@@ -10141,7 +10141,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Jugar
+  m_Text: PLAY
 --- !u!222 &944096016
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -11060,7 +11060,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Salir
+  m_Text: QUIT
 --- !u!222 &1426770131
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -16222,7 +16222,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Cargando
+  m_Text: Loading
 --- !u!222 &2004170595
 CanvasRenderer:
   m_ObjectHideFlags: 0
