@@ -12068,7 +12068,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Poder Ataque
+  m_Text: Attack Power
 --- !u!222 &897791732
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -12166,7 +12166,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Batalla Perdida
+  m_Text: Lost Battle
 --- !u!222 &944096016
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -12312,7 +12312,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 974243655}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.114449814, y: 0.3474932, z: -0.042778365, w: 0.929688}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -14113,7 +14113,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Reiniciar
+  m_Text: RESTART
 --- !u!222 &1408619448
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -14192,7 +14192,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Inventario
+  m_Text: 'inventory
 
 '
 --- !u!222 &1416665773
@@ -14424,7 +14424,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Poder Salto
+  m_Text: Power Leap
 --- !u!222 &1428653730
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -14503,7 +14503,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Potenciadores
+  m_Text: Resources
 --- !u!222 &1440887917
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -15378,7 +15378,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Alimento
+  m_Text: food
 --- !u!222 &1757884137
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -15589,7 +15589,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Nivel Superado
+  m_Text: Level Surpassed
 --- !u!222 &1820210821
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -20840,7 +20840,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Salir
+  m_Text: QUIT
 --- !u!222 &1976998815
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -20994,7 +20994,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Cargando
+  m_Text: Loading
 --- !u!222 &2004170595
 CanvasRenderer:
   m_ObjectHideFlags: 0
